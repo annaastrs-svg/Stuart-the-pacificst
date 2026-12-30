@@ -15,10 +15,7 @@ better jejejeje
 
 | Eschematic              | PCB                                               | 3D                                |BackView                 |
 | ----------------------- | ------------------------------------------------- | --------------------------------- |-------------------------|
-|<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" />
-|<img width="890" height="580" alt="image" src="https://github.com/user-attachments/assets/e279b30d-ed97-4cdb-bc47-0ce0b6e20c3d" />
-|<img width="605" height="421" alt="image" src="https://github.com/user-attachments/assets/8b2db11e-1c56-4fe9-8e86-3077fa51c3d2" />
-|<img width="993" height="676" alt="image" src="https://github.com/user-attachments/assets/924c762f-9686-448c-8416-b22404d3d0ce" />
+|<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" />|<img width="890" height="580" alt="image" src="https://github.com/user-attachments/assets/e279b30d-ed97-4cdb-bc47-0ce0b6e20c3d" />|<img width="605" height="421" alt="image" src="https://github.com/user-attachments/assets/8b2db11e-1c56-4fe9-8e86-3077fa51c3d2" />|<img width="993" height="676" alt="image" src="https://github.com/user-attachments/assets/924c762f-9686-448c-8416-b22404d3d0ce" />
 
  
 
