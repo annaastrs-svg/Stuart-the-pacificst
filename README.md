@@ -52,10 +52,9 @@ the malenki is the flysky listener, the motor driver.
 I used Rhino 7, its a weir one but its the only one i know how to use.
 
 if u have trouble with the files let me know
-<img width="1637" height="890" alt="image" src="https://github.com/user-attachments/assets/ed21623c-dc9c-495f-9d6c-bbd369b427ea" />
-This is the process
-
-<img width="1663" height="887" alt="image" src="https://github.com/user-attachments/assets/afe67785-f514-49cc-b308-6aa0f8177209" />
+| proccess  |  good one | 
+|---------|----------|
+<img width="1637" height="890" alt="image" src="https://github.com/user-attachments/assets/ed21623c-dc9c-495f-9d6c-bbd369b427ea" /><img width="1663" height="887" alt="image" src="https://github.com/user-attachments/assets/afe67785-f514-49cc-b308-6aa0f8177209" />
 OU YEAAAA
 
 I DID A BETTER CAD WOWOOWOW
