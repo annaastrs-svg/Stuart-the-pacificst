@@ -13,8 +13,8 @@ Connections
 I Developed the PCB!!!
 better jejejeje
 
-| Eschematic              | PCB                                               
-| ----------------------- | ------------------------------------------------- | --------------------------------- |-------------------------|
+| Eschematic              | PCB                                             |  
+| ----------------------- | ------------------------------------------------- |
 |<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" />|<img width="890" height="580" alt="image" src="https://github.com/user-attachments/assets/e279b30d-ed97-4cdb-bc47-0ce0b6e20c3d" />
 
 And the view
