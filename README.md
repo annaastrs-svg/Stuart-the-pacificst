@@ -1,23 +1,27 @@
 # Stuart-the-pacificst
 Stuart is a Pacifict'nt battle bot (weapon) inspired by [Valkyrie battlebot](https://battlebots.fandom.com/wiki/Valkyrie) 
 
-This is the .exe part of [Stuart-the-Pacifist](https://github.com/annaastrs-svg/Stuart-the-pacificst) 
-
-
-Connections 
-<img width="1650" height="870" alt="Captura de pantalla 2026-12-21 202708" src="https://github.com/user-attachments/assets/ad2f6674-6f33-451c-a668-3c987791652e" />
 
 
  DEMO [VIDEOOO]() 
 
+
+This is the .exe part of [Stuart-the-Pacifist](https://github.com/annaastrs-svg/Stuart-the-pacificst) 
+
+
+# Connections 
+<img width="1650" height="870" alt="Captura de pantalla 2026-12-21 202708" src="https://github.com/user-attachments/assets/ad2f6674-6f33-451c-a668-3c987791652e" />
+
+
+# PCB
 I Developed the PCB!!!
-better jejejeje
+
 
 | Eschematic              | PCB                                             |  
 | ----------------------- | ------------------------------------------------- |
 |<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" />|<img width="890" height="580" alt="image" src="https://github.com/user-attachments/assets/e279b30d-ed97-4cdb-bc47-0ce0b6e20c3d" />
 
-And the view
+And the view ! 
 
 
 | 3D                                |BackView                 |
@@ -73,7 +77,7 @@ I used Rhino 7, its a weir one but its the only one i know how to use.
 
 if u have trouble with the files let me know
 <img width="1637" height="890" alt="image" src="https://github.com/user-attachments/assets/ed21623c-dc9c-495f-9d6c-bbd369b427ea" />
-this is the process
+This is the process
 
 <img width="1663" height="887" alt="image" src="https://github.com/user-attachments/assets/afe67785-f514-49cc-b308-6aa0f8177209" />
 OU YEAAAA
@@ -101,4 +105,8 @@ OK so the components are diferent,maybe its dumb buuuut it works jjijij
 | Radio FlySky | hand control | aliexpress | 1 | $28.30 | [Ver enlace](https://es.aliexpress.com/item/1005006047479105.html?src=bing&exp_tag=pcgcp&albch=shopping&acnt=135105396&albcp=555911495&albag=1302922606485527&slnk=&trgt=pla-2333232394166511&plac=&crea=81432729292565&netw=o&device=c&mtctp=e&utm_source=Bing&utm_medium=shopping&utm_campaign=PA_Bing_MX_PMAX_ALL_MAXV__AESupply_261024_paid+buyer+new&utm_content=all&utm_term=flysky&msclkid=b7c0fb2daa6511a60a25900a5ff14adb&aff_fcid=f53d21863a33477f9500d31aa096dc27-1797780889820-06267-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=f53d21863a33477f9500d31aa096dc27-1797780889820-06267-UneMJZVf&terminal_id=5927158648684954809663ec4040b6d2&afSmartRedirect=n&gatewayAdapt=glo2esp) |
 | Wheels | for the movement | bing | 2 | $13.91 | [Ver enlace](https://www.bing.com/shop/productdetails?goid=595488228009&entryPoint=genresultspage&q=ruedas+de+caucho+para+N20&FORM=GRPPDP) |
 | N20 | Weapon | MercadoLibre | 1 | $5.70 | [Ver enlace](https://articulo.mercadolibre.com.mx/MLM-3768262870-mini-motor-motorreductor-n20-300-500-1000-rpm-12v-arduino-_JM?matt_tool=86027330&matt_word=&matt_source=microsoft&matt_campaign_id=571793581&matt_ad_group_id=1178678884777126&matt_match_type=e&matt_network=o&matt_device=c&matt_creative=&matt_keyword=&matt_ad_position=&matt_ad_type=&matt_merchant_id=50061809&matt_product_id=MLM3768262870&matt_product_partition_id=4577266916385015&matt_target_id=pla-4577266916385015&msclkid=a5f89409d13c18e31d6bff249c12adb6&utm_source=bing&utm_medium=cpc&utm_campaign=MLM_ML_BING_AO_HOME%20%26%20INDUSTRY-ALL-ALL_X_PLA_ALLB_TXS_ALL-API&utm_term=4577266916385015&utm_content=HOME%20%26%20INDUSTRY) |
+
+# Credits
+
+
 Malenki Nano Creator [MarkR42](https://github.com/MarkR42/malenki-nano) im ur fan...
