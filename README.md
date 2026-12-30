@@ -13,9 +13,13 @@ Connections
 I Developed the PCB!!!
 better jejejeje
 
-| Eschematic              | PCB                                               | 3D                                |
-| ----------------------- | ------------------------------------------------- | --------------------------------- |
-|<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" />|<img width="1327" height="827" alt="Captura de pantalla 2026-12-19 105508" src="https://github.com/user-attachments/assets/a0502740-025e-4c1a-a359-202506c0e6f2" />|<img width="806" height="658" alt="Captura de pantalla 2026-12-19 105531" src="https://github.com/user-attachments/assets/a0ccb787-8e8e-4e50-b7ef-da8414c6002a" />
+| Eschematic              | PCB                                               | 3D                                |BackView                 |
+| ----------------------- | ------------------------------------------------- | --------------------------------- |-------------------------|
+|<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" />
+|<img width="890" height="580" alt="image" src="https://github.com/user-attachments/assets/e279b30d-ed97-4cdb-bc47-0ce0b6e20c3d" />
+|<img width="605" height="421" alt="image" src="https://github.com/user-attachments/assets/8b2db11e-1c56-4fe9-8e86-3077fa51c3d2" />
+|<img width="993" height="676" alt="image" src="https://github.com/user-attachments/assets/924c762f-9686-448c-8416-b22404d3d0ce" />
+
  
 
 In the PCB I used a lott of components:
